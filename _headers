@@ -1,0 +1,7 @@
+https://:project.pages.dev/*
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+
+/*
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Cross-Origin-Embedder-Policy: unsafe-none
+  X-Frame-Options: SAMEORIGIN
